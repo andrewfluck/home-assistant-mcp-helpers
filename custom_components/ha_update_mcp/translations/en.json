@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Home Assistant MCP Helpers",
+        "description": "Register admin-only MCP helper tools for Home Assistant."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "This integration is already configured."
+    }
+  }
+}
